@@ -1,10 +1,10 @@
 # Aprendendo Sozinha(o)
 
-:loudspeaker: Primeiro crie seu cronograma!
+🎯 Primeiro crie seu cronograma!
 
-:alien: Dica: [Use a plataforma Notion](https://www.youtube.com/watch?v=ltTJ84N_jZY)
+Dica: [Use a plataforma Notion](https://www.youtube.com/watch?v=ltTJ84N_jZY)
 
-# :chart_with_downwards_trend: AULAS COMPLEMENTARES PARA CIÊNCIA DE DADOS
+# 📝 AULAS COMPLEMENTARES PARA CIÊNCIA DE DADOS
 
 [Introdução à Lógica Matemática](https://www.youtube.com/playlist?list=PL7RjLI0hJPfClF1VUbV6rxEKhisvGKeiI)
 
@@ -51,7 +51,7 @@
 
 -----
 
-## :page_with_curl: Metodologia de ciência de dados 
+## ✍️ Metodologia de ciência de dados 
 |  Conteúdo | Curso |
 | -----  | -------| 
 | Metodologia | [Coursera](https://www.coursera.org/learn/data-science-methodology) |
